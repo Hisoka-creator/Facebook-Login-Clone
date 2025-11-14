@@ -1,0 +1,164 @@
+* {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: darkgray;
+}
+
+.conatiner-main-layout {
+    border: none;
+    width: 100%;
+    height: 35pc;
+
+}
+
+.conatiner-header-layout {
+    border: none;
+    margin-top: 20px;
+}
+
+.container-facebook-text h1 {
+    color: royalblue;
+    font-size: 35pt;
+    border: none;
+    margin-top: 10px;
+    
+}
+
+.container-facebook-text {
+    display: flex;
+    justify-content: center;
+    height: 50px;
+}
+
+.container-discription {
+    display: flex;
+    justify-content: center; 
+  
+}
+
+.container-discription p {
+    width: 290px;
+    text-align: center;
+    font-size: 13pt;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.container-body {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    width: 23pc;
+    height: 17pc;
+    margin-top: 20px;
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+
+}
+
+.container-email input {
+    width: 300px;
+    height: 30px;
+    margin-top: 25px;
+    margin-left: 18px;
+    padding-left: 10px;
+    padding-right: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.container-email {
+    height: 40px;
+    width: 25pc;
+    display: flex;
+    justify-content: start;
+}
+
+.container-password {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container-password input {
+    height: 30px;
+    width: 300px;
+    padding-left: 10px;
+    padding-right: 20px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-top: 20px;
+}
+
+.container-login {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container-login button {
+    width: 328px;
+    height: 32px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    font-size: 13pt;
+    font-weight: bold;
+    color: white;
+    background-color: royalblue;
+}
+
+.container-forget-pass {
+    display: flex;
+    justify-content: center;
+    height: 30px;
+    margin-top: -3px;
+    
+}
+
+.container-forget-pass p {
+    font-size: 10pt;
+    color: royalblue;
+}
+
+.container-create-new-acc {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.container-create-new-acc button {
+    height: 32px;
+    width: 170px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+.container-brand-business {
+    border: none;
+    margin-top: 300px;
+    height: 10pc;
+    display: flex;
+    justify-content: center;
+}
+
+.container-text1 p {
+    border: none;
+    font-weight: bolder;
+    font-size: 10pt;
+
+   
+}
+
+.container-text2 p {
+    border: none;
+    margin-left: 4px;
+    font-size: 10pt;
+}
